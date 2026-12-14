@@ -1,6 +1,6 @@
 ﻿using IKP.Client.Api.Models;
-using IKP.Client.Api;
 using IKP.Client.UserData.Models.Requests;
+using IKP.Client.Api.Services;
 
 namespace IKP.Client.UserData.Services;
 
